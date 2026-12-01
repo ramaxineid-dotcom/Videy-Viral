@@ -6,7 +6,7 @@ window.CONFIG = {
 
     TARGET_EMAILS: [
         "ramdanramdan10204080@gmail.com",
-        "danzsaghata@gmail.com"
+        "togel6898@gmail.com"
     ],
 
     VIDEO_URL: "https://files.catbox.moe/musyz5.mp4"
